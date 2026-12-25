@@ -1,6 +1,6 @@
 cask "paul-center" do
-  version "0.5.13"
-  sha256 "773b2b94ebd912d602b4acaeb2782512287506fb166bcc685da70f29a6c3fa98"
+  version "0.5.14"
+  sha256 "57ec4b165919d247f3023c09a35a3d9033ca215966b3c0d18396e5844580449b"
 
   url "https://paulcenter.ai/download/Paul-Center-#{version}.dmg"
   name "Paul Center"
@@ -17,6 +17,7 @@ cask "paul-center" do
   depends_on macos: :sonoma
 
   auto_updates true
+
 
 
 
