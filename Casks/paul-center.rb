@@ -1,6 +1,6 @@
 cask "paul-center" do
-  version "0.5.14"
-  sha256 "57ec4b165919d247f3023c09a35a3d9033ca215966b3c0d18396e5844580449b"
+  version "0.5.15"
+  sha256 "c4a9ef75e38d9f97eca96c57d2941c2455aaa0e0c4a4d565d905662c89fa3925"
 
   url "https://paulcenter.ai/download/Paul-Center-#{version}.dmg"
   name "Paul Center"
